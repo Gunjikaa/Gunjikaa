@@ -29,6 +29,7 @@ I'm a CSE student passionate about problem solving, software development, and bu
 
 *  LinkedIn: (https://www.linkedin.com/in/gunjika-adhikari-570a9b321/)
 *  Email: **gunjika617@gmail.com**
+*  Leetcode: **https://leetcode.com/u/Gunjika_Adhikari/**
 
 
 </writing>
